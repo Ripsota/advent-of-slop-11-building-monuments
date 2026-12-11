@@ -1,32 +1,30 @@
-# My Advent of AI Slop entry
+# Monument to Tolik — Building Monuments (Day 11)
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+An interactive 3D web experience built for Day 11 (**"Building monuments"**) of [Advent of AI Slop](https://advent-of-slop.quesma.com).
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+Watch a crew of 14 human builders, wheelbarrows, steel-pipe scaffolding, and a lattice tower crane construct a monumental dog-treat statue of **Tolik** on an open sunlit meadow—using 2,456 individual sculpted dog treats (honey-oat bone biscuits, carob wafers, organic kibble nuggets, yogurt-frosted muzzle & paw treats, smoked jerky plinth beams, a blueberry-glazed collar, and a purple bone tag), while real-life Tolik trots around the field supervising.
 
-## Publishing
+## Controls
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+- **Timeline & Phase Pills**: Scrub anywhere from surveying the field (`0%`) through plinth, paws, saddle & tail, collar/snout/ears, and scaffolding removal/grand unveiling (`100%`).
+- **Playback**: Play/Pause, `1x / 2x / 5x` speed, Rebuild, **Toss Treats!** celebration burst, and procedural Web Audio sound toggle.
+- **Camera**: Drag to orbit, scroll to zoom, or switch between **Wide Field**, **Builders**, **Tolik Cam**, and **Orbit** turntable presets.
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+## Sources
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+- [Three.js](https://threejs.org/) (`three` v0.187.0, including `OrbitControls` and physical atmospheric `Sky`) — MIT License.
+- All 3D dog treat geometries, baked biscuit/oat/jerky/meadow textures, wildflower foliage, human builders, and Web Audio API sound effects are generated procedurally in-browser with no external image or audio assets.
 
-## More
+## How it was made
 
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
+- **Model**: Gemini 4 Hydrogen
+- **Agent**: Antigravity
+- **Tokens used**: Not directly exposed by the runtime environment.
 
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+## Commands
 
 ```sh
 pnpm install
 pnpm dev      # http://localhost:5173/
-pnpm build
+pnpm build    # typecheck and build to dist/
 ```
